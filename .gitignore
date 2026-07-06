@@ -1,0 +1,19 @@
+﻿@"
+models/
+dist/
+build/
+venv/
+*.gguf
+*.bin
+*.pth
+*.safetensors
+*.exe
+__pycache__/
+*.pyc
+*.log
+chroma_data/
+notes/
+backups/
+generated_images/
+my_archive/
+"@ | Out-File -FilePath .gitignore -Encoding UTF8
